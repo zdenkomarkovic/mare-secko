@@ -2,8 +2,8 @@ import type { FaqItem } from "@/components/ui/Faq";
 
 export const HOME_FAQ: FaqItem[] = [
   {
-    q: "Na kojoj teritoriji radi Mare Secko?",
-    a: "Radimo na teritoriji cele Srbije – u gradovima, prigradskim naseljima i selima. Za udaljene lokacije dogovaramo izlazak unapred.",
+    q: "Gde se nalazi Mare Secko i na kojoj teritoriji radi?",
+    a: "Sedište nam je u Beogradu, a radimo na teritoriji cele Srbije – u gradovima, prigradskim naseljima i selima. Za udaljene lokacije dogovaramo izlazak unapred.",
   },
   {
     q: "Da li je procena besplatna?",

@@ -13,7 +13,7 @@ import { Faq } from "@/components/ui/Faq";
 import { CtaBand } from "@/components/ui/CtaBand";
 
 export const metadata = buildMetadata({
-  title: "Seča visokih stabala i visinski radovi – cela Srbija",
+  title: "Seča visokih stabala i visinski radovi – Beograd i cela Srbija",
   description: SITE_DESCRIPTION,
   path: "/",
 });
@@ -42,7 +42,7 @@ export default function HomePage() {
           <div>
             <p className="inline-flex items-center gap-2 border border-lime/40 bg-lime/10 px-3 py-1.5 font-display text-sm uppercase tracking-widest text-lime">
               <Icon name="pin" className="h-4 w-4" />
-              Radimo na teritoriji cele Srbije
+              Iz Beograda – radimo u celoj Srbiji
             </p>
             <h1 className="mt-6 text-[3.4rem] font-bold leading-[0.95] sm:text-7xl lg:text-8xl">
               <span className="text-lime">Mare</span>
@@ -79,7 +79,8 @@ export default function HomePage() {
           </div>
 
           <div className="relative mx-auto w-full max-w-md lg:max-w-none">
-            <div className="relative aspect-[4/5] overflow-hidden border-2 border-lime shadow-[10px_10px_0_0_#7ed32133]">
+            <div className="relative aspect-[4/5]">
+              <div className="fade-edges absolute inset-0">
               <Image
                 src="/usluge/seca-drveca.jpg"
                 alt="Penjač u zaštitnoj opremi seče visoko stablo motornom testerom, piljevina leti u vazduhu"
@@ -88,8 +89,8 @@ export default function HomePage() {
                 sizes="(min-width:1024px) 40vw, 90vw"
                 className="object-cover"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-ink/80 via-transparent to-transparent" />
-              <p className="absolute bottom-4 left-4 right-4 font-display text-2xl uppercase leading-tight">
+              </div>
+              <p className="absolute bottom-6 left-6 right-6 font-display text-2xl uppercase leading-tight">
                 Visoko? <span className="text-lime">Nema predaje.</span>
               </p>
             </div>
@@ -170,8 +171,8 @@ export default function HomePage() {
             <p>
               Radimo sa profesionalnom opremom i iskusnim ljudima, jasno
               dogovaramo cenu i rok, a posle posla ostavljamo čist prostor.
-              Pokrivamo celu Srbiju, od velikih gradova do sela i teže dostupnih
-              lokacija.
+              Sedište nam je u Beogradu, a radimo na teritoriji cele Srbije – od
+              velikih gradova do sela i teže dostupnih lokacija.
             </p>
             <ul>
               <li>seča visokih, nagnutih, suvih i opasnih stabala</li>
@@ -217,11 +218,11 @@ export default function HomePage() {
             <div className="max-w-2xl">
               <p className="font-display uppercase tracking-widest text-lime">Područje rada</p>
               <h2 id="podrucje-h" className="mt-2 text-4xl font-bold sm:text-5xl">
-                Radimo na teritoriji cele Srbije
+                Iz Beograda dolazimo u celu Srbiju
               </h2>
               <p className="mt-5 leading-relaxed text-mute">
-                Dolazimo na vašu adresu – bez obzira da li ste u Beogradu, Novom
-                Sadu, Nišu ili u najudaljenijem selu. Pogledajte gradove u kojima
+                Naša baza je u Beogradu, a na vašu adresu dolazimo gde god da ste – u
+                Novom Sadu, Nišu, Kragujevcu ili u najudaljenijem selu. Pogledajte gradove u kojima
                 najčešće radimo.
               </p>
             </div>

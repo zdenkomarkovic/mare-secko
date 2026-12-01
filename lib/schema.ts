@@ -14,8 +14,15 @@ export function localBusinessSchema() {
     description: SITE_DESCRIPTION,
     telephone: BUSINESS.phoneTel,
     image: `${SITE_URL}/og-image.jpg`,
-    areaServed: { "@type": "Country", name: "Srbija" },
-    address: { "@type": "PostalAddress", addressCountry: "RS" },
+    areaServed: [
+      { "@type": "City", name: "Beograd" },
+      { "@type": "Country", name: "Srbija" },
+    ],
+    address: {
+      "@type": "PostalAddress",
+      addressLocality: "Beograd",
+      addressCountry: "RS",
+    },
     hasOfferCatalog: {
       "@type": "OfferCatalog",
       name: "Usluge",

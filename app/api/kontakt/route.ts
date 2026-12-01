@@ -8,17 +8,21 @@ import { z } from "zod";
 export const runtime = "nodejs";
 
 const schema = z.object({
-  name: z.string().trim().min(2, "Unesite ime").max(100),
+  name: z.string({ required_error: "Unesite ime" }).trim().min(2, "Unesite ime").max(100),
   phone: z
-    .string()
+    .string({ required_error: "Unesite broj telefona" })
     .trim()
     .regex(/^[+]?[\d\s\-().\/]{6,20}$/, "Unesite ispravan broj telefona"),
   email: z.string().trim().email().max(150).optional().or(z.literal("")),
   service: z.string().trim().max(120).optional(),
   city: z.string().trim().max(100).optional(),
-  message: z.string().trim().min(5, "Opišite posao").max(2000),
+  message: z
+    .string({ required_error: "Opišite posao" })
+    .trim()
+    .min(5, "Opišite posao")
+    .max(2000),
   // honeypot – botovi popunjavaju
-  website: z.string().max(0).optional(),
+  website: z.string().max(200).optional(),
 });
 
 const escapeHtml = (s: string) =>

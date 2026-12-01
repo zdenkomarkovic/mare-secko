@@ -14,7 +14,7 @@ export function Footer() {
           </p>
           <p className="mt-4 text-sm leading-relaxed text-mute">
             Seča visokorizičnih stabala i svi visinski radovi na jednom mestu.
-            Profesionalno, sigurno, na visini – na teritoriji cele Srbije.
+            Sa sedištem u Beogradu, radimo na teritoriji cele Srbije.
           </p>
           <a
             href={`tel:${BUSINESS.phoneTel}`}
@@ -25,7 +25,7 @@ export function Footer() {
           </a>
           <p className="mt-2 flex items-center gap-2 text-sm text-mute">
             <Icon name="pin" className="h-4 w-4 text-lime" />
-            Radimo na teritoriji cele Srbije
+            Beograd · radimo u celoj Srbiji
           </p>
         </div>
 

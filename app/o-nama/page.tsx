@@ -31,8 +31,8 @@ export default function AboutPage() {
             Mi smo <span className="text-lime">Mare Secko</span>
           </h1>
           <p className="mt-6 max-w-3xl text-lg leading-relaxed text-mute">
-            Specijalizovana ekipa za seču visokorizičnih stabala i sve vrste
-            visinskih radova. Sečemo, čistimo, uređujemo – više od očekivanog.
+            Specijalizovana ekipa iz Beograda za seču visokorizičnih stabala i sve
+            vrste visinskih radova, koja radi na teritoriji cele Srbije. Sečemo, čistimo, uređujemo – više od očekivanog.
           </p>
         </div>
       </section>

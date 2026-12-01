@@ -37,7 +37,7 @@ export const CITIES: City[] = [
     seoDescription:
       "Seča visokih i opasnih stabala u Beogradu: Zemun, Novi Beograd, Zvezdara, Voždovac, Čukarica i okolina. Segmentno spuštanje u tesnim dvorištima, odvoz drveta. Besplatna procena 063 731 4206.",
     h1: "Seča stabala u Beogradu – visoka i opasna stabla uklanjamo bez štete",
-    lead: "Beograd je grad sa mnogo starih lipa, kestenova, topola i bagrema u dvorištima, uz zgrade i uz ulice. Kada takvo stablo pređe granicu bezbednosti, a ispod je krov, automobil ili susedno dvorište, rešenje je penjanje i segmentno spuštanje – upravo ono što radimo širom Beograda.",
+    lead: "Mare Secko ima sedište u Beogradu, pa na beogradske adrese stižemo najbrže. Beograd je grad sa mnogo starih lipa, kestenova, topola i bagrema u dvorištima, uz zgrade i uz ulice. Kada takvo stablo pređe granicu bezbednosti, a ispod je krov, automobil ili susedno dvorište, rešenje je penjanje i segmentno spuštanje – upravo ono što radimo širom Beograda.",
     sections: [
       {
         title: "Stara dvorišta u Zemunu, na Voždovcu i Zvezdari",

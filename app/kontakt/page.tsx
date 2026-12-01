@@ -7,9 +7,9 @@ import { Icon } from "@/components/ui/Icon";
 import { BUSINESS_ID } from "@/lib/schema";
 
 export const metadata = buildMetadata({
-  title: "Kontakt – besplatna procena, pozovite 063 731 4206",
+  title: "Kontakt Beograd – besplatna procena, pozovite 063 731 4206",
   description:
-    "Kontaktirajte Mare Secko za besplatnu procenu seče stabala i visinskih radova. Pozovite 063 731 4206 ili pošaljite upit. Radimo na teritoriji cele Srbije.",
+    "Kontaktirajte Mare Secko za besplatnu procenu seče stabala i visinskih radova. Pozovite 063 731 4206 ili pošaljite upit. Sedište u Beogradu, radimo u celoj Srbiji.",
   path: "/kontakt",
 });
 
@@ -67,7 +67,7 @@ export default function ContactPage() {
               <Icon name="pin" className="h-5 w-5 shrink-0 text-lime" />
               <span>
                 <strong className="block text-bone">Područje rada</strong>
-                <span className="text-mute">Cela Srbija – dolazimo na vašu adresu</span>
+                <span className="text-mute">Sedište u Beogradu, radimo u celoj Srbiji – dolazimo na vašu adresu</span>
               </span>
             </li>
             <li className="flex gap-3">

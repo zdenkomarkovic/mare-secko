@@ -9,14 +9,15 @@ export const SITE_NAME = "Mare Secko";
 export const SITE_TAGLINE = "Seča visokorizičnih stabala i visinski radovi";
 
 export const SITE_DESCRIPTION =
-  "Mare Secko – profesionalna seča visokorizičnih stabala, uklanjanje rastinja, antikorozivna zaštita metala, radovi na krovovima, pranje crepa i svi visinski radovi na teritoriji cele Srbije. Besplatna procena: 063 731 4206.";
+  "Mare Secko iz Beograda – profesionalna seča visokorizičnih stabala, uklanjanje rastinja, antikorozivna zaštita metala, radovi na krovovima, pranje crepa i svi visinski radovi u Beogradu i na teritoriji cele Srbije. Besplatna procena: 063 731 4206.";
 
 export const BUSINESS = {
   name: "Mare Secko",
   phoneDisplay: "063 731 4206",
   phoneTel: "+381637314206",
   phoneWa: "381637314206",
-  area: "Cela Srbija",
+  area: "Beograd i cela Srbija",
+  baseCity: "Beograd",
 } as const;
 
 export const NAV_LINKS = [

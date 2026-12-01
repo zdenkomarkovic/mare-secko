@@ -29,7 +29,7 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: `${SITE_NAME} – ${SITE_TAGLINE} | cela Srbija`,
+    default: `${SITE_NAME} – ${SITE_TAGLINE} | Beograd i cela Srbija`,
     template: `%s | ${SITE_NAME}`,
   },
   description: SITE_DESCRIPTION,
@@ -45,6 +45,7 @@ export const metadata: Metadata = {
     "popravka krova",
     "pranje crepa",
     "Mare Secko",
+    "seča stabala Beograd",
     "Srbija",
   ],
   alternates: { canonical: SITE_URL },

@@ -78,7 +78,7 @@ export default async function ServicePage({ params }: Props) {
               </Link>
             </div>
           </div>
-          <div className="relative mx-auto aspect-[4/5] w-full max-w-sm overflow-hidden border-2 border-lime shadow-[8px_8px_0_0_#7ed32133] lg:max-w-none">
+          <div className="fade-edges relative mx-auto aspect-[4/5] w-full max-w-sm lg:max-w-none">
             <Image
               src={s.image}
               alt={s.imageAlt}
